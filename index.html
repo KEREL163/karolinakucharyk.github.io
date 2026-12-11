@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Karolina Kucharyk — Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Przyklejony pasek nawigacji -->
+  <header class="navbar" id="top">
+    <div class="container navbar-inner">
+      <a href="#top" class="brand-btn" data-i18n="brand">KAROLINA KUCHARYK</a>
+
+      <nav class="nav-links" aria-label="Nawigacja główna">
+        <a href="#o-mnie" class="nav-btn" data-i18n="nav_about">O MNIE</a>
+        <a href="#umiejetnosci" class="nav-btn" data-i18n="nav_skills">UMIEJĘTNOŚCI</a>
+        <a href="#projekty" class="nav-btn" data-i18n="nav_projects">GRY</a>
+        <a href="#kontakt" class="nav-btn" data-i18n="nav_contact">KONTAKT</a>
+      </nav>
+
+      <button type="button" id="langToggle" class="lang-btn" aria-label="Zmień język">
+        ENG / PL
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Sekcja O mnie -->
+    <section id="o-mnie" class="section about-section">
+      <div class="container about-grid">
+        <div class="avatar-box">
+          <!-- Podmień src na: assets/awatar.webp -->
+          <img
+            id="avatarImg"
+            src="assets/awatar.webp"
+            alt="Grafika awatara — Karolina Kucharyk"
+          />
+          <div class="avatar-placeholder" id="avatarPlaceholder" data-i18n="avatar_placeholder">
+            TUTAJ GRAFIKA MOJEGO AWATARA
+          </div>
+        </div>
+
+        <div class="about-content">
+          <h1 class="hero-title" data-i18n="brand">KAROLINA KUCHARYK</h1>
+          <p class="about-text" id="aboutDescription" data-i18n="about_desc">
+            TUTAJ OPIS MNIE — napisz kilka zdań o tym, co tworzysz (animacje, gry, grafika 2D, concept art), co Cię inspiruje i jakiego rodzaju projektów lub współpracy szukasz.
+          </p>
+
+          <div class="about-actions">
+            <a href="#projekty" class="action-btn" data-i18n="btn_projects">PROJEKTY</a>
+            <!-- Podmień href na swój plik PDF, np. assets/cv-pl.pdf -->
+            <a href="assets/cv-pl.pdf" target="_blank" rel="noopener noreferrer" class="action-btn" data-i18n="btn_cv">
+              CV
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="divider" />
+
+    <!-- Sekcja Umiejętności i Programy -->
+    <section id="umiejetnosci" class="section skills-section">
+      <div class="container skills-grid">
+        <div class="skills-col">
+          <h2 class="section-subtitle" data-i18n="skills_title">UMIEJĘTNOŚCI</h2>
+          <ul class="skills-list">
+            <li data-i18n="skill_1">Animacja poklatkowa</li>
+            <li data-i18n="skill_2">Animacja rigowana 2D</li>
+            <li data-i18n="skill_3">Grafika 2D</li>
+            <li data-i18n="skill_4">Concept art</li>
+          </ul>
+        </div>
+
+        <div class="programs-col">
+          <h2 class="section-subtitle" data-i18n="programs_title">PROGRAMY</h2>
+          <div class="programs-columns">
+            <div class="prog-group">
+              <h3 data-i18n="prog_cat_1">Programowanie:</h3>
+              <ul>
+                <li>Unity</li>
+                <li>Godot</li>
+              </ul>
+            </div>
+
+            <div class="prog-group">
+              <h3 data-i18n="prog_cat_2">Grafika i animacja:</h3>
+              <ul>
+                <li>Procreate</li>
+                <li>Photoshop</li>
+                <li>ToonSquid</li>
+                <li>Figma</li>
+                <li>Blender</li>
+              </ul>
+            </div>
+
+            <div class="prog-group">
+              <h3 data-i18n="prog_cat_3">Montaż Wideo:</h3>
+              <ul>
+                <li>HitFilm</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sekcja Moje projekty -->
+    <section id="projekty" class="section projects-section">
+      <div class="container">
+        <div class="projects-header">
+          <h2 class="projects-title" data-i18n="projects_title">MOJE PROJEKTY</h2>
+
+          <div class="filter-bar" role="group" aria-label="Filtruj projekty">
+            <button type="button" class="filter-btn" data-filter="animacja" data-i18n="filter_anim">
+              ANIMACJA
+            </button>
+            <button type="button" class="filter-btn" data-filter="grafika-2d" data-i18n="filter_2d">
+              GRAFIKA 2D
+            </button>
+            <button type="button" class="filter-btn" data-filter="concept-art" data-i18n="filter_concept">
+              CONCEPT ART
+            </button>
+            <button type="button" class="filter-btn active" data-filter="all" data-i18n="filter_all">
+              WSZYSTKO
+            </button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid">
+          <!-- Kafelki projektów generuje dynamicznie script.js -->
+        </div>
+      </div>
+    </section>
+
+    <hr class="divider" />
+  </main>
+
+  <!-- Stopka: Kontakt i Social Media -->
+  <footer id="kontakt" class="section footer-section">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <h2 class="footer-heading" data-i18n="contact_title">KONTAKT:</h2>
+        <div class="footer-buttons">
+          <!-- Podmień adres e-mail na swój -->
+          <a href="mailto:karolina.kucharyk@example.com" class="footer-btn" data-i18n="btn_email">
+            EMAIL
+          </a>
+          <!-- Podmień link na swój profil Itch.io -->
+          <a href="https://itch.io" target="_blank" rel="noopener noreferrer" class="footer-btn">
+            Itch.io
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h2 class="footer-heading" data-i18n="social_title">SOCIAL MEDIA:</h2>
+        <div class="footer-buttons">
+          <!-- Podmień linki na swój YouTube i Instagram -->
+          <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" class="footer-btn">
+            YOUTUBE
+          </a>
+          <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="footer-btn">
+            INSTAGRAM
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Okno szczegółów projektu (Modal / Galeria) -->
+  <div class="modal-backdrop" id="projectModal" aria-hidden="true">
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitleValue">
+      <button type="button" class="modal-close" id="modalClose" aria-label="Zamknij okno">&times;</button>
+
+      <div class="modal-gallery-top">
+        <div class="main-viewer">
+          <button type="button" class="viewer-arrow prev-arrow" id="prevSlide" aria-label="Poprzednia grafika">
+            &lsaquo;
+          </button>
+
+          <div class="main-viewer-stage">
+            <img id="modalMainImage" src="" alt="" />
+            <div class="viewer-caption" id="modalViewerHint">TU SIĘ GRAFIKI WYŚWIETLAJĄ:</div>
+          </div>
+
+          <button type="button" class="viewer-arrow next-arrow" id="nextSlide" aria-label="Następna grafika">
+            &rsaquo;
+          </button>
+        </div>
+
+        <div class="thumbs-grid-2x2" id="modalThumbsGrid" aria-label="Miniatury galerii">
+          <!-- 4 miniatury generowane przez script.js -->
+        </div>
+      </div>
+
+      <div class="modal-details">
+        <p class="detail-row">
+          <strong data-i18n="label_title">TYTUŁ GRY:</strong>
+          <span id="modalTitleValue"></span>
+        </p>
+        <p class="detail-row">
+          <strong data-i18n="label_desc">OPIS GRY:</strong>
+          <span id="modalDescValue"></span>
+        </p>
+        <p class="detail-row">
+          <strong data-i18n="label_role">MOJA ROLA:</strong>
+          <span id="modalRoleValue"></span>
+        </p>
+        <p class="detail-row">
+          <strong data-i18n="label_tools">UŻYTE PROGRAMY:</strong>
+          <span id="modalToolsValue"></span>
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
